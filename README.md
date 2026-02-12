@@ -1,0 +1,1 @@
+Make sure to use "source .venv/bin/activate" to activate virtual environment before working
